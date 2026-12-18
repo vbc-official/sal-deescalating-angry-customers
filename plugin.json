@@ -1,0 +1,17 @@
+{
+  "name": "sal-deescalating-angry-customers",
+  "displayName": "De-Escalating Frustrated Customers and Turning Saves into Loyalty (Hạ nhiệt khách hàng bức xúc và biến xử lý khủng hoảng thành lòng trung thành)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/sal-deescalating-angry-customers",
+  "homepage": "https://github.com/vbc-official",
+  "description": "De-Escalating Frustrated Customers and Turning Saves into Loyalty | Hạ nhiệt khách hàng bức xúc và biến xử lý khủng hoảng thành lòng trung thành - Trang bị cho đội Support",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply sal-deescalating-angry-customers (Hạ nhiệt khách hàng bức xúc và biến xử lý khủng hoảng thành lòng trung thành) to my current task",
+    "Validate inputs and checklist for sal-deescalating-angry-customers"
+  ]
+}
